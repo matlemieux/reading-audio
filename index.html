@@ -16,7 +16,7 @@ fetch('titles.json').then(r=>r.json()).then(T=>{const x=T[id];
  if(!x){$('m').textContent='Scan the code on your reading sheet to hear it.';return}
  const zh=id.endsWith('C');document.documentElement.style.setProperty('--c',zh?'#F2907F':'#93B7F7');
  document.title=x[0];$('id').textContent=id;$('t').textContent=x[0];$('sub').textContent=x[1];$('sub').lang=zh?'zh-Hant':'ja';
- const a=$('a'),b=$('play');a.src='audio/'+id+'.mp3';$('p').hidden=false;
+ const a=$('a'),b=$('play');a.src='audio/'+id.slice(0,-1)+'.mp3';$('p').hidden=false;
  b.onclick=()=>a.paused?a.play():a.pause();a.onplay=()=>b.textContent='❚❚ Pause';a.onpause=a.onended=()=>b.textContent='▶ Play';
  a.onerror=()=>{$('p').hidden=true;$('m').textContent='The audio for this sheet is not ready yet.'};
  document.querySelectorAll('[data-r]').forEach(q=>q.onclick=()=>{a.playbackRate=+q.dataset.r;document.querySelectorAll('[data-r]').forEach(z=>z.setAttribute('aria-pressed',z===q))});

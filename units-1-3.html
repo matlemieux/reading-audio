@@ -1,29 +1,28 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#121314"><meta name="robots" content="noindex">
 <title>Listen to units 1 to 3</title>
 <style>
-:root{color-scheme:dark}
+:root{color-scheme:dark;--c:#c9ccd0}
 body{margin:0;font:17px/1.4 system-ui,"Noto Sans TC","Noto Sans JP",sans-serif;background:#121314;color:#ececea}
 main{max-width:720px;margin:auto;padding:20px 16px 120px}h1{font-size:1.5rem;margin:0 0 4px}h2{font-size:1.15rem;margin:28px 0 8px}
-button{font:inherit;cursor:pointer}.tabs button{border:1px solid #6b7075;background:#1e2022;color:#ececea;border-radius:99px;padding:8px 16px;margin:10px 4px 0 0}.tabs button[aria-pressed=true]{background:#ececea;color:#121314}
+button{font:inherit;cursor:pointer}
 .r{display:flex;gap:12px;align-items:center;width:100%;box-sizing:border-box;text-align:left;background:#1e2022;border:0;border-left:8px solid var(--c);padding:10px 12px;margin:0 0 6px;color:inherit}
 .r[aria-current=true]{outline:3px solid var(--c)}.r b{color:var(--c);min-width:4.2em}.r small{display:block;color:#b4b8bc}.r i{margin-left:auto;font-style:normal;color:#b4b8bc;white-space:nowrap}
 footer{position:fixed;bottom:0;left:0;right:0;background:#1e2022;border-top:1px solid #44484c;padding:8px 16px}footer div{max-width:720px;margin:auto}audio{width:100%}
 </style>
 <main><h1>American English File 2, units 1 to 3</h1><div>Tap a reading to hear it.</div>
-<div class="tabs"><button data-f="" aria-pressed="true">All 18</button><button data-f="C">Chinese</button><button data-f="J">Japanese</button></div><div id="l"></div></main>
+<div id="l"></div></main>
 <footer><div><div id="n">Nothing playing</div><audio id="a" controls preload="none"></audio></div></footer>
 <script>
-const L=[["TR001C", "1A", "Topic reading"], ["TR001J", "1A", "Topic reading"], ["TR002C", "1B", "Topic reading"], ["TR002J", "1B", "Topic reading"], ["TR004C", "1C", "Topic reading"], ["TR004J", "1C", "Topic reading"], ["TR005C", "2A", "Topic reading"], ["TR005J", "2A", "Topic reading"], ["TR006C", "2B", "Topic reading"], ["TR006J", "2B", "Topic reading"], ["TR007C", "2C", "Topic reading"], ["TR007J", "2C", "Topic reading"], ["TR008C", "3A", "Topic reading"], ["TR008J", "3A", "Topic reading"], ["TR009C", "3B", "Topic reading"], ["TR009J", "3B", "Topic reading"], ["TR010C", "3C", "Topic reading"], ["TR010J", "3C", "Topic reading"]];
-const $=i=>document.getElementById(i),a=$('a');let T={},f='',rows=[],cur=null;
-function play(k){cur=k;a.src='audio/'+k+'.mp3';a.play();$('n').textContent=k+'  '+T[k][0];mark()}
+const L=[["TR001","1A"],["TR002","1B"],["TR004","1C"],["TR005","2A"],["TR006","2B"],["TR007","2C"],["TR008","3A"],["TR009","3B"],["TR010","3C"]];
+const $=i=>document.getElementById(i),a=$('a');let T={},rows=[],cur=null;
+function play(k){cur=k;a.src='audio/'+k+'.mp3';a.play();$('n').textContent=k+'  '+T[k+'C'][0];mark()}
 function mark(){rows.forEach(r=>r.setAttribute('aria-current',r.dataset.k===cur))}
 function draw(){const l=$('l');l.textContent='';rows=[];let u='';
- for(const [k,les,ty] of L){if(f&&!k.endsWith(f))continue;
+ for(const [k,les] of L){
   if(les[0]!==u){u=les[0];const h=document.createElement('h2');h.textContent='Unit '+u;l.append(h)}
-  const b=document.createElement('button');b.className='r';b.dataset.k=k;b.style.setProperty('--c',k.endsWith('C')?'#F2907F':'#93B7F7');
-  const s=document.createElement('b'),d=document.createElement('span'),m=document.createElement('small'),i=document.createElement('i');
-  s.textContent=k;d.textContent=T[k][0];m.textContent=T[k][1];m.lang=k.endsWith('C')?'zh-Hant':'ja';i.textContent=les;d.append(m);b.append(s,d,i);b.onclick=()=>play(k);l.append(b);rows.push(b)}
+  const b=document.createElement('button');b.className='r';b.dataset.k=k;
+  const s=document.createElement('b'),d=document.createElement('span'),m=document.createElement('small'),j=document.createElement('small'),i=document.createElement('i');
+  s.textContent=k;d.textContent=T[k+'C'][0];m.textContent=T[k+'C'][1];m.lang='zh-Hant';j.textContent=T[k+'J'][1];j.lang='ja';i.textContent=les;d.append(m,j);b.append(s,d,i);b.onclick=()=>play(k);l.append(b);rows.push(b)}
  mark()}
-document.querySelectorAll('[data-f]').forEach(q=>q.onclick=()=>{f=q.dataset.f;document.querySelectorAll('[data-f]').forEach(z=>z.setAttribute('aria-pressed',z===q));draw()});
 fetch('titles.json').then(r=>r.json()).then(t=>{T=t;draw()});
 </script></html>
