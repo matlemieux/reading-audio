@@ -1,11 +1,12 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#121314"><meta name="robots" content="noindex">
 <title>Reading audio</title>
 <style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;font:18px/1.4 system-ui,"Noto Sans TC","Noto Sans JP",sans-serif;background:#f6f5f2;color:#1c1c1c}
-main{width:min(92vw,460px);box-sizing:border-box;background:#fff;border-top:10px solid var(--c,#444);padding:28px 24px;text-align:center}
+:root{color-scheme:dark}
+body{margin:0;min-height:100vh;display:grid;place-items:center;font:18px/1.4 system-ui,"Noto Sans TC","Noto Sans JP",sans-serif;background:#121314;color:#ececea}
+main{width:min(92vw,460px);box-sizing:border-box;background:#1e2022;border-top:10px solid var(--c,#8a8f94);padding:28px 24px;text-align:center}
 h1{font-size:1.6rem;margin:.2em 0}#sub{color:var(--c);font-size:1.15rem;margin:0 0 1.2em}#id{font-weight:700;letter-spacing:.04em}
-audio{width:100%}button{font:inherit;font-weight:700;color:#fff;background:var(--c,#444);border:0;border-radius:99px;padding:14px 34px;margin:0 0 18px;min-height:48px}
-.sp{margin-top:14px}.sp button{font-weight:400;background:#eee;color:#222;padding:8px 18px;margin:0 4px}.sp button[aria-pressed=true]{background:var(--c);color:#fff}
+audio{width:100%}button{font:inherit;font-weight:700;color:#121314;background:var(--c,#c9ccd0);border:0;border-radius:99px;padding:14px 34px;margin:0 0 18px;min-height:48px}
+.sp{margin-top:14px}.sp button{font-weight:400;background:#34373a;color:#ececea;padding:8px 18px;margin:0 4px}.sp button[aria-pressed=true]{background:var(--c);color:#121314}
 </style>
 <main><div id="id"></div><h1 id="t">Reading audio</h1><p id="sub"></p><div id="p" hidden><button id="play">▶ Play</button><audio id="a" controls preload="metadata"></audio>
 <div class="sp"><button data-r="0.8">Slower</button><button data-r="1" aria-pressed="true">Normal</button></div></div><p id="m" role="status"></p></main>
@@ -13,7 +14,7 @@ audio{width:100%}button{font:inherit;font-weight:700;color:#fff;background:var(-
 const $=i=>document.getElementById(i),id=decodeURIComponent(location.search.slice(1).split('&')[0]).toUpperCase();
 fetch('titles.json').then(r=>r.json()).then(T=>{const x=T[id];
  if(!x){$('m').textContent='Scan the code on your reading sheet to hear it.';return}
- const zh=id.endsWith('C');document.documentElement.style.setProperty('--c',zh?'#B23A2E':'#27498F');
+ const zh=id.endsWith('C');document.documentElement.style.setProperty('--c',zh?'#F2907F':'#93B7F7');
  document.title=x[0];$('id').textContent=id;$('t').textContent=x[0];$('sub').textContent=x[1];$('sub').lang=zh?'zh-Hant':'ja';
  const a=$('a'),b=$('play');a.src='audio/'+id+'.mp3';$('p').hidden=false;
  b.onclick=()=>a.paused?a.play():a.pause();a.onplay=()=>b.textContent='❚❚ Pause';a.onpause=a.onended=()=>b.textContent='▶ Play';
