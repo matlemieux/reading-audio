@@ -31,7 +31,7 @@ function draw(){const l=$('l');l.textContent='';rows=[];let u='';
   const s=document.createElement('b'),d=document.createElement('span'),m=document.createElement('small'),j=document.createElement('small'),i=document.createElement('i');
   s.textContent=k;d.textContent=T[k+'C'][0];m.textContent=T[k+'C'][1];m.lang='zh-Hant';j.textContent=T[k+'J'][1];j.lang='ja';i.textContent=les;d.append(m,j);b.append(s,d,i);b.onclick=()=>play(k);l.append(b);rows.push(b)}
  mark()}
-for(const k in B){const b=document.createElement('button');b.textContent=k==='Starter'?k:'File '+k;b.dataset.b=k;b.onclick=()=>pick(k);$('b').append(b)}
+for(const k of ['Starter',...Object.keys(B).filter(k=>k!=='Starter')]){const b=document.createElement('button');b.textContent=k==='Starter'?k:'File '+k;b.dataset.b=k;b.onclick=()=>pick(k);$('b').append(b)}
 function pick(k){book=k;history.replaceState(null,'','#'+k);show()}
 function show(){document.querySelectorAll('[data-b]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.b===book));draw();scrollTo(0,0)}
 onhashchange=()=>{const k=location.hash.slice(1);if(B[k]){book=k;show()}};
