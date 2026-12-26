@@ -294,5 +294,325 @@
  "TR035J": [
   "You Couldn't Make It Up",
   "作り話のような本当の話"
+ ],
+ "TR039C": [
+  "My Classroom Is the World",
+  "我的教室就是全世界"
+ ],
+ "TR039J": [
+  "My Classroom Is the World",
+  "私の教室は世界"
+ ],
+ "TR041C": [
+  "Postcards from Kenting",
+  "來自墾丁的明信片"
+ ],
+ "TR041J": [
+  "Postcards from Kenting",
+  "墾丁からの絵はがき"
+ ],
+ "TR042C": [
+  "At the Gym Front Desk",
+  "在健身房櫃檯"
+ ],
+ "TR042J": [
+  "At the Gym Front Desk",
+  "ジムの受付で"
+ ],
+ "TR043C": [
+  "What's in Your Bag?",
+  "你的包包裡有什麼？"
+ ],
+ "TR043J": [
+  "What's in Your Bag?",
+  "かばんの中には何がある？"
+ ],
+ "TR044C": [
+  "Shopping in Jiufen",
+  "九份購物記"
+ ],
+ "TR044J": [
+  "Shopping in Jiufen",
+  "九份でお買い物"
+ ],
+ "TR045C": [
+  "Our Lunar New Year Photo",
+  "我們的農曆新年合照"
+ ],
+ "TR045J": [
+  "Our Lunar New Year Photo",
+  "私たちの旧正月の写真"
+ ],
+ "TR046C": [
+  "For Sale: My Old Blue Scooter",
+  "出售：我的藍色舊機車"
+ ],
+ "TR046J": [
+  "For Sale: My Old Blue Scooter",
+  "売ります：私の青い古いスクーター"
+ ],
+ "TR047C": [
+  "Breakfast Is My Favorite Meal",
+  "早餐是我最喜歡的一餐"
+ ],
+ "TR047J": [
+  "Breakfast Is My Favorite Meal",
+  "朝食は一番好きな食事"
+ ],
+ "TR048C": [
+  "Three People, Three Jobs",
+  "三個人，三種工作"
+ ],
+ "TR048J": [
+  "Three People, Three Jobs",
+  "三人、三つの仕事"
+ ],
+ "TR049C": [
+  "A Day in the Life of a Bus Driver",
+  "公車司機的一天"
+ ],
+ "TR049J": [
+  "A Day in the Life of a Bus Driver",
+  "バス運転手の一日"
+ ],
+ "TR050C": [
+  "The Weekend Survey",
+  "週末大調查"
+ ],
+ "TR050J": [
+  "The Weekend Survey",
+  "週末アンケート"
+ ],
+ "TR051C": [
+  "Movie Night Rules",
+  "電影之夜的規則"
+ ],
+ "TR051J": [
+  "Movie Night Rules",
+  "映画の夜のルール"
+ ],
+ "TR052C": [
+  "Can I Park Here?",
+  "我可以在這裡停車嗎？"
+ ],
+ "TR052J": [
+  "Can I Park Here?",
+  "ここに駐車してもいい？"
+ ],
+ "TR053C": [
+  "Find a Hobby Buddy",
+  "尋找同好夥伴"
+ ],
+ "TR053J": [
+  "Find a Hobby Buddy",
+  "趣味の仲間を見つけよう"
+ ],
+ "TR054C": [
+  "\"What Are You Doing?\"",
+  "「你在做什麼？」"
+ ],
+ "TR054J": [
+  "\"What Are You Doing?\"",
+  "「何してるの？」"
+ ],
+ "TR055C": [
+  "Street Style in Ximending",
+  "西門町街頭穿搭"
+ ],
+ "TR055J": [
+  "Street Style in Ximending",
+  "西門町のストリートスタイル"
+ ],
+ "TR056C": [
+  "Hostel Review: Sea Breeze, Hualien",
+  "青年旅館評論：花蓮海風"
+ ],
+ "TR056J": [
+  "Hostel Review: Sea Breeze, Hualien",
+  "ホステルのレビュー：花蓮のシーブリーズ"
+ ],
+ "TR057C": [
+  "The Missing Cake",
+  "消失的蛋糕"
+ ],
+ "TR057J": [
+  "The Missing Cake",
+  "消えたケーキ"
+ ],
+ "TR058C": [
+  "From Tainan to Toronto",
+  "從台南到多倫多"
+ ],
+ "TR058J": [
+  "From Tainan to Toronto",
+  "台南からトロントへ"
+ ],
+ "TR059C": [
+  "Two Very Different Days",
+  "截然不同的兩天"
+ ],
+ "TR059J": [
+  "Two Very Different Days",
+  "まったく違う二つの日"
+ ],
+ "TR060C": [
+  "The Woman in Seat 7A",
+  "7A 座位的女子"
+ ],
+ "TR060J": [
+  "The Woman in Seat 7A",
+  "座席7Aの女性"
+ ],
+ "TR061C": [
+  "My Roommate's Room",
+  "我室友的房間"
+ ],
+ "TR061J": [
+  "My Roommate's Room",
+  "ルームメートの部屋"
+ ],
+ "TR062C": [
+  "Seven Ways to Slow Down",
+  "放慢腳步的七個方法"
+ ],
+ "TR062J": [
+  "Seven Ways to Slow Down",
+  "ゆっくり暮らすための七つの方法"
+ ],
+ "TR063C": [
+  "What Foreigners Say About Taiwan",
+  "外國人眼中的台灣"
+ ],
+ "TR063J": [
+  "What Foreigners Say About Taiwan",
+  "外国人が語る台湾"
+ ],
+ "TR064C": [
+  "Who Has the Healthiest Habits?",
+  "誰的習慣最健康？"
+ ],
+ "TR064J": [
+  "Who Has the Healthiest Habits?",
+  "一番健康的な習慣の持ち主は？"
+ ],
+ "TR065C": [
+  "The Noisy Upstairs Neighbors",
+  "樓上的吵鬧鄰居"
+ ],
+ "TR065J": [
+  "The Noisy Upstairs Neighbors",
+  "うるさい上の階の住人"
+ ],
+ "TR066C": [
+  "Messages from Around the World",
+  "來自世界各地的訊息"
+ ],
+ "TR066J": [
+  "Messages from Around the World",
+  "世界中からのメッセージ"
+ ],
+ "TR067C": [
+  "The Cowherd and the Weaver Girl",
+  "牛郎與織女"
+ ],
+ "TR067J": [
+  "The Cowherd and the Weaver Girl",
+  "牛飼いと織姫"
+ ],
+ "TR068C": [
+  "Three Ways to Celebrate",
+  "三種慶祝方式"
+ ],
+ "TR068J": [
+  "Three Ways to Celebrate",
+  "三つのお祝いの仕方"
+ ],
+ "TR040C": [
+  "Meet the Street Singer",
+  "認識街頭歌手"
+ ],
+ "TR040J": [
+  "Meet the Street Singer",
+  "ストリートシンガーに会おう"
+ ],
+ "TR069C": [
+  "My First Lunar New Year in Taiwan",
+  "我在台灣的第一個農曆新年"
+ ],
+ "TR069J": [
+  "My First Lunar New Year in Taiwan",
+  "台湾で初めての旧正月"
+ ],
+ "TR070C": [
+  "The Night Market Thief",
+  "夜市小偷"
+ ],
+ "TR070J": [
+  "The Night Market Thief",
+  "夜市の泥棒"
+ ],
+ "TR071C": [
+  "My Tiny Apartment in Taipei",
+  "我在台北的小公寓"
+ ],
+ "TR071J": [
+  "My Tiny Apartment in Taipei",
+  "台北の小さなアパート"
+ ],
+ "TR072C": [
+  "Taiwan: Smaller Than You Think, Bigger Than You Know",
+  "台灣：比你想的小，也比你知道的大"
+ ],
+ "TR072J": [
+  "Taiwan: Smaller Than You Think, Bigger Than You Know",
+  "台湾：思ったより小さく、知っているより大きい"
+ ],
+ "TR073C": [
+  "The Most Dangerous Hike of My Life",
+  "我人生中最危險的一次登山"
+ ],
+ "TR073J": [
+  "The Most Dangerous Hike of My Life",
+  "人生で一番危険な登山"
+ ],
+ "TR074C": [
+  "Our Weekend Plan for Tainan",
+  "我們的台南週末計畫"
+ ],
+ "TR074J": [
+  "Our Weekend Plan for Tainan",
+  "台南での週末の計画"
+ ],
+ "TR075C": [
+  "The Fortune Teller of Longshan Temple",
+  "龍山寺的算命師"
+ ],
+ "TR075J": [
+  "The Fortune Teller of Longshan Temple",
+  "龍山寺の占い師"
+ ],
+ "TR076C": [
+  "Things That Surprised Me in Taiwan",
+  "台灣讓我驚訝的事"
+ ],
+ "TR076J": [
+  "Things That Surprised Me in Taiwan",
+  "台湾で驚いたこと"
+ ],
+ "TR077C": [
+  "A Week Without a Smartphone",
+  "沒有智慧型手機的一週"
+ ],
+ "TR077J": [
+  "A Week Without a Smartphone",
+  "スマートフォンのない一週間"
+ ],
+ "TR078C": [
+  "Five Questions for a Night Market Vendor",
+  "訪問夜市攤販的五個問題"
+ ],
+ "TR078J": [
+  "Five Questions for a Night Market Vendor",
+  "夜市の屋台の人に五つの質問"
  ]
 }

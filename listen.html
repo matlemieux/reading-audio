@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#121314"><meta name="robots" content="noindex">
-<title>Listen to American English File 2</title>
+<title>Listen to American English File</title>
 <style>
 :root{color-scheme:dark;--c:#c9ccd0}
 body{margin:0;font:17px/1.4 system-ui,"Noto Sans TC","Noto Sans JP",sans-serif;background:#121314;color:#ececea}
@@ -7,23 +7,32 @@ main{max-width:720px;margin:auto;padding:20px 16px 120px}h1{font-size:1.5rem;mar
 button{font:inherit;cursor:pointer}
 .r{display:flex;gap:12px;align-items:center;width:100%;box-sizing:border-box;text-align:left;background:#1e2022;border:0;border-left:8px solid var(--c);padding:10px 12px;margin:0 0 6px;color:inherit}
 .r[aria-current=true]{outline:3px solid var(--c)}.r b{color:var(--c);min-width:4.2em}.r small{display:block;color:#b4b8bc}.r i{margin-left:auto;font-style:normal;color:#b4b8bc;white-space:nowrap}
+nav{display:flex;gap:8px;margin:12px 0}nav button{flex:1;min-height:44px;border:0;border-radius:8px;background:#34373a;color:#ececea}nav button[aria-pressed=true]{background:var(--c);color:#121314;font-weight:700}
 footer{position:fixed;bottom:0;left:0;right:0;background:#1e2022;border-top:1px solid #44484c;padding:8px 16px}footer div{max-width:720px;margin:auto}audio{width:100%}
 </style>
-<main><h1>American English File 2</h1><div>Tap a reading to hear it.</div>
+<main><h1>American English File</h1><nav id="b" aria-label="Book"></nav><div>Tap a reading to hear it.</div>
 <div id="l"></div></main>
 <footer><div><div id="n">Nothing playing</div><audio id="a" controls preload="none"></audio></div></footer>
 <script>
-const L=[["TR001","1A"],["TR002","1B"],["TR004","1C"],["TR005","2A"],["TR006","2B"],["TR007","2C"],["TR008","3A"],["TR009","3B"],["TR010","3C"],["TR011","4A"],["TR012","4B"],["TR013","4C"],["TR014","5A"],["TR015","5B"],["TR016","5C"],["TR017","6A"],["TR018","6B"],["TR019","6C"],["TR020","7A"],["TR021","7B"],["TR022","7C"],["TR023","8A"],["TR024","8B"],["TR025","8C"],["TR026","9A"],["TR027","9B"],["TR028","9C"],["TR029","10A"],["TR030","10B"],["TR031","10C"],["TR032","11A"],["TR033","11B"],["TR034","11C"],["TR035","12A"],["TR036","12B"],["TR037","12C"]];
+const B={
+ "Starter":[["TR001","1A"],["TR039","1B"],["TR041","2A"],["TR042","2B"],["TR043","3A"],["TR044","3B"],["TR045","4A"],["TR046","4B"],["TR047","5A"],["TR008","5B"],["TR048","6A"],["TR049","6B"],["TR050","7A"],["TR051","7B"],["TR052","8A"],["TR053","8B"],["TR054","9A"],["TR055","9B"],["TR056","10A"],["TR057","10B"],["TR058","11A"],["TR059","11B"],["TR060","12A"],["TR013","12B"]],
+ "1":[["TR001","1A"],["TR039","1B"],["TR042","1C"],["TR061","2A"],["TR044","2B"],["TR062","2C"],["TR063","3A"],["TR048","3B"],["TR026","3C"],["TR045","4A"],["TR049","4B"],["TR064","4C"],["TR053","5A"],["TR065","5B"],["TR066","5C"],["TR067","6A"],["TR068","6B"],["TR040","6C"],["TR006","7A"],["TR008","7B"],["TR069","7C"],["TR070","8A"],["TR071","8B"],["TR007","8C"],["TR038","9A"],["TR047","9B"],["TR072","9C"],["TR073","10A"],["TR074","10B"],["TR075","10C"],["TR076","11A"],["TR012","11B"],["TR077","11C"],["TR051","12A"],["TR005","12B"],["TR078","12C"]],
+ "2":[["TR001","1A"],["TR002","1B"],["TR004","1C"],["TR005","2A"],["TR006","2B"],["TR007","2C"],["TR008","3A"],["TR009","3B"],["TR010","3C"],["TR011","4A"],["TR012","4B"],["TR013","4C"],["TR014","5A"],["TR015","5B"],["TR016","5C"],["TR017","6A"],["TR018","6B"],["TR019","6C"],["TR020","7A"],["TR021","7B"],["TR022","7C"],["TR023","8A"],["TR024","8B"],["TR025","8C"],["TR026","9A"],["TR027","9B"],["TR028","9C"],["TR029","10A"],["TR030","10B"],["TR031","10C"],["TR032","11A"],["TR033","11B"],["TR034","11C"],["TR035","12A"],["TR036","12B"],["TR037","12C"]]};
+let book=location.hash.slice(1);if(!B[book])book="Starter";
 const $=i=>document.getElementById(i),a=$('a');let T={},rows=[],cur=null;
 function play(k){cur=k;a.src='audio/'+k+'.mp3';a.play();$('n').textContent=k+'  '+T[k+'C'][0];mark()}
 function mark(){rows.forEach(r=>r.setAttribute('aria-current',r.dataset.k===cur))}
 function draw(){const l=$('l');l.textContent='';rows=[];let u='';
- for(const [k,les] of L){
+ for(const [k,les] of B[book]){
   const g='Unit '+parseInt(les);
   if(g!==u){u=g;const h=document.createElement('h2');h.textContent=g;l.append(h)}
   const b=document.createElement('button');b.className='r';b.dataset.k=k;
   const s=document.createElement('b'),d=document.createElement('span'),m=document.createElement('small'),j=document.createElement('small'),i=document.createElement('i');
   s.textContent=k;d.textContent=T[k+'C'][0];m.textContent=T[k+'C'][1];m.lang='zh-Hant';j.textContent=T[k+'J'][1];j.lang='ja';i.textContent=les;d.append(m,j);b.append(s,d,i);b.onclick=()=>play(k);l.append(b);rows.push(b)}
  mark()}
-fetch('titles.json').then(r=>r.json()).then(t=>{T=t;draw()});
+for(const k in B){const b=document.createElement('button');b.textContent=k==='Starter'?k:'File '+k;b.dataset.b=k;b.onclick=()=>pick(k);$('b').append(b)}
+function pick(k){book=k;history.replaceState(null,'','#'+k);show()}
+function show(){document.querySelectorAll('[data-b]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.b===book));draw();scrollTo(0,0)}
+onhashchange=()=>{const k=location.hash.slice(1);if(B[k]){book=k;show()}};
+fetch('titles.json').then(r=>r.json()).then(t=>{T=t;show()});
 </script></html>
