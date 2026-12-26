@@ -13,13 +13,13 @@ footer{position:fixed;bottom:0;left:0;right:0;background:#1e2022;border-top:1px 
 <div id="l"></div></main>
 <footer><div><div id="n">Nothing playing</div><audio id="a" controls preload="none"></audio></div></footer>
 <script>
-const L=[["TR001","1A"],["TR002","1B"],["TR004","1C"],["TR005","2A"],["TR006","2B"],["TR007","2C"],["TR008","3A"],["TR009","3B"],["TR010","3C"],["TR011","4A"],["TR012","4B"],["TR013","4C"],["TR014","5A"],["TR015","5B"],["TR016","5C"],["TR017","6A"],["TR018","6B"],["TR019","6C"],["TR020","7A"],["TR021","7B"],["TR022","7C"],["TR023","8A"],["TR024","8B"],["TR025","8C"],["TR026","9A"],["TR027","9B"],["TR028","9C"],["TR029","10A"],["TR030","10B"],["TR031","10C"],["TR032","11A"],["TR033","11B"],["TR034","11C"],["TR035","12A"],["TR036","12B"],["TR037","12C"],["TR038","PE 3"]];
+const L=[["TR001","1A"],["TR002","1B"],["TR004","1C"],["TR005","2A"],["TR006","2B"],["TR007","2C"],["TR008","3A"],["TR009","3B"],["TR010","3C"],["TR011","4A"],["TR012","4B"],["TR013","4C"],["TR014","5A"],["TR015","5B"],["TR016","5C"],["TR017","6A"],["TR018","6B"],["TR019","6C"],["TR020","7A"],["TR021","7B"],["TR022","7C"],["TR023","8A"],["TR024","8B"],["TR025","8C"],["TR026","9A"],["TR027","9B"],["TR028","9C"],["TR029","10A"],["TR030","10B"],["TR031","10C"],["TR032","11A"],["TR033","11B"],["TR034","11C"],["TR035","12A"],["TR036","12B"],["TR037","12C"]];
 const $=i=>document.getElementById(i),a=$('a');let T={},rows=[],cur=null;
 function play(k){cur=k;a.src='audio/'+k+'.mp3';a.play();$('n').textContent=k+'  '+T[k+'C'][0];mark()}
 function mark(){rows.forEach(r=>r.setAttribute('aria-current',r.dataset.k===cur))}
 function draw(){const l=$('l');l.textContent='';rows=[];let u='';
  for(const [k,les] of L){
-  const g=les.startsWith('PE')?'Practical English':'Unit '+parseInt(les);
+  const g='Unit '+parseInt(les);
   if(g!==u){u=g;const h=document.createElement('h2');h.textContent=g;l.append(h)}
   const b=document.createElement('button');b.className='r';b.dataset.k=k;
   const s=document.createElement('b'),d=document.createElement('span'),m=document.createElement('small'),j=document.createElement('small'),i=document.createElement('i');
